@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="import" href="./aud/">
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+</style>
+
+<body>
+
+
+    <div id="mouse"></div>
+    <div id="layout"></div>
+    <div class="sc-as">
+        <p id="score-old">0</p>
+        <h2 id="score-new">0</h2>
+    </div>
+    <div data-hidden="true" class="end">
+        <h1>Game Over</h1>
+        <p>Your Score: <span id="finalscore">0</span></p>
+        <button id="restartbtn">Restart</button>
+
+    </div>
+
+    <audio loop autoplay id="audio" src="/aud/retro-arcade-game-music-297305.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
